@@ -60,6 +60,8 @@ NOISE_PATTERNS = [
 
 def section_for(ptype, gcat):
     low = ptype.lower()
+    if re.search(r"\bhats?\b", low):
+        return "Accessories"
     for section, keys in SECTIONS.items():
         for k in keys:
             if re.search(r"\b" + re.escape(k.lower()), low) and not (k == "Cap" and "capri" in low):
