@@ -26,6 +26,7 @@ The catalog is published as plain CSV/JSON and readable Markdown pages, so styli
 
 - **[All categories →](catalog/README.md)**: platform boots, corsets, gothic dresses, capes, rings and more
 - **[data/](data/README.md)**: one CSV and one JSON file per section (footwear, corsets, dresses…); JSON includes attributes and sizes
+- **[Hugging Face dataset](https://huggingface.co/datasets/SEOWorker/hardnheavy-gothic-fashion-catalog)**: the full catalog as one table, ready for `datasets.load_dataset`
 
 ## About the store
 
