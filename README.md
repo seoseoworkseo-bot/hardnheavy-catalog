@@ -10,9 +10,9 @@ The catalog is published as plain CSV/JSON and readable Markdown pages, so styli
 | Section | Products |
 |---|---|
 | [Footwear](catalog/README.md#footwear) | 1945 |
-| [Tops](catalog/README.md#tops) | 1314 |
+| [Tops](catalog/README.md#tops) | 1303 |
 | [Bottoms](catalog/README.md#bottoms) | 1062 |
-| [Accessories](catalog/README.md#accessories) | 936 |
+| [Accessories](catalog/README.md#accessories) | 947 |
 | [Jewelry](catalog/README.md#jewelry) | 927 |
 | [Outerwear](catalog/README.md#outerwear) | 705 |
 | [Corsets](catalog/README.md#corsets) | 623 |
