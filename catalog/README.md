@@ -26,6 +26,7 @@
 - [Helmets](accessories/helmets.md) — 16
 - [Wallets](accessories/wallets.md) — 13
 - [Belt Buckles](accessories/belt-buckles.md) — 11
+- [Top Hats](accessories/top-hats.md) — 11
 - [Bandanas](accessories/bandanas.md) — 10
 - [Crossbody Bags](accessories/crossbody-bags.md) — 10
 - [Head Accessories](accessories/head-accessories.md) — 10
@@ -189,7 +190,6 @@
 - [Buckle Strap Tops](tops/buckle-strap-tops.md) — 21
 - [Tunics](tops/tunics.md) — 14
 - [Sweaters](tops/sweaters.md) — 12
-- [Top Hats](tops/top-hats.md) — 11
 - [Tube Tops](tops/tube-tops.md) — 9
 - [Cardigans](tops/cardigans.md) — 6
 - [Cut-Out Tops](tops/cut-out-tops.md) — 6
